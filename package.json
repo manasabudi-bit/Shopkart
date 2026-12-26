@@ -1,0 +1,22 @@
+{
+  "name": "shopkart",
+  "version": "1.0.0",
+  "description": "ShopKart - Full-stack fashion e-commerce platform with automated order, inventory, alert, and activity logging workflows.",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "node scripts/dev.js",
+    "start": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "seed:admin": "npm --prefix server run seed:admin",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "test:server": "npm --prefix server test",
+    "test:client": "npm --prefix client test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

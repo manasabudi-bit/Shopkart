@@ -1,0 +1,163 @@
+.details-container {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+.details-back {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #555;
+  text-decoration: none;
+}
+
+.details-layout {
+  display: flex;
+  gap: 45px;
+  align-items: flex-start;
+}
+
+.details-image {
+  width: 45%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #f4f4f4;
+}
+
+.details-info {
+  flex: 1;
+}
+
+.details-category {
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.details-info h1 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.details-price {
+  font-size: 26px;
+  font-weight: bold;
+  color: #222;
+}
+
+.details-description {
+  color: #555;
+  line-height: 1.6;
+  margin: 22px 0;
+}
+
+.details-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.details-actions button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.details-actions .details-wishlist {
+  background: #eee;
+}
+
+.details-message {
+  color: green;
+}
+
+.details-not-found {
+  text-align: center;
+  padding: 50px;
+}
+
+@media (max-width: 700px) {
+  .details-layout {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .details-image {
+    width: 100%;
+    height: 350px;
+  }
+}
+.details-quantity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.details-quantity-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.details-quantity-controls button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: #eee;
+  color: #222;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.details-quantity-controls button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.details-size {
+  margin: 24px 0;
+}
+
+.details-size p {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.details-size-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.details-size-options button {
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  color: #222;
+  cursor: pointer;
+}
+
+.details-size-options button:hover {
+  border-color: #222;
+}
+
+.details-size-options .size-selected {
+  background: #222;
+  color: white;
+  border-color: #222;
+}
+
+.details-size .size-error {
+  color: #c62828;
+  font-size: 14px;
+  font-weight: normal;
+}

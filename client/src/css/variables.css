@@ -1,0 +1,46 @@
+:root {
+  /* Required ShopKart palette — zero pink or purple */
+  --navy: #14283F;
+  --navy-deep: #0E1D2E;
+  --navy-soft: #E8EEF5;
+  --teal: #087F78;
+  --teal-dark: #06635E;
+  --teal-soft: #E2F3F1;
+  --ivory: #F7F5EF;
+  --ivory-deep: #EEEAE0;
+  --charcoal: #252B33;
+  --muted: #5A6470;
+  --muted-light: #78828E;
+  --white: #FFFFFF;
+  --border: #DDE3EA;
+  --border-subtle: #EAEFF3;
+
+  /* Semantic accents (no pink/purple) */
+  --success-text: #166534;
+  --success-bg: #E3F5EA;
+  --warning-text: #92400E;
+  --warning-bg: #FEF3C7;
+  --danger-text: #991B1B;
+  --danger-bg: #FDE8E8;
+  --slate-text: #475569;
+  --slate-bg: #F1F5F9;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, Cambria, serif;
+
+  /* Spacing & Shape */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Subtle elevation */
+  --shadow-sm: 0 1px 3px rgba(20, 40, 63, 0.06);
+  --shadow-md: 0 8px 24px rgba(20, 40, 63, 0.08);
+  --shadow-lg: 0 18px 40px rgba(20, 40, 63, 0.12);
+
+  /* Layout */
+  --container-max: 1240px;
+  --nav-height: 70px;
+}
