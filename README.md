@@ -273,4 +273,5 @@ npm run build
 - **0:40–0:52:** "Switching to the protected **Admin Dashboard**, here is the live KPI overview, sales chart, the active low-stock alert, and the **Automation Activity** page showing the full event trail."
 - **0:52–1:00:** "If I update the order to **Shipped**, the customer gets an instant notification. And if it's cancelled—even twice—stock is restored back to **6** exactly once, automatically resolving the alert."
 #   S h o p k a r t  
+ #   S h o p k a r t  
  
